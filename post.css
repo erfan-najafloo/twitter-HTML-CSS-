@@ -1,0 +1,132 @@
+.tweet-box {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 550px;
+
+}
+
+.tweet-box:hover {
+    background-color: rgb(245, 245, 245);
+}
+
+.account-info {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding-left: 15px;
+    width: 450px;
+}
+
+.account-info img {
+    height: 50px;
+    border: none;
+    border-radius: 35px;
+    opacity: 0.9;
+    transition: 0.3s;
+    z-index: 1;
+    margin-right: 7px;
+}
+
+.account-info img:hover {
+    opacity: 1;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding-top: 5px;
+
+}
+
+.account-name {
+    font-size: 15px;
+    color: black;
+    font-weight: bold;
+    font-family: arial;
+    margin: 0;
+}
+
+.user-info img {
+    margin-left: 3px;
+    height: 17px;
+}
+
+.account-id {
+    font-size: 15px;
+    color: gray;
+    font-family: arial;
+    margin: 0;
+    padding: 0;
+}
+
+.buttoms {
+    display: flex;
+    align-items: center;
+    margin-left: 25px;
+    padding-top: 5px;
+
+}
+
+.buttoms img {
+    height: 20px;
+    opacity: 0.7;
+}
+
+.dicription pre {
+    color: black;
+    font-family: arial;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.tweet-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.preview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 550px;
+}
+
+.preview img {
+    max-width: 450px;
+    border-radius: 25px;
+}
+
+.bottom-icons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.bottom-icons-left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 400px;
+}
+
+.bottom-icons-right {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 15px;
+}
+
+.bottom-icons img {
+    height: 20px;
+}
+
+.bottom-icons p {
+    color: rgb(37, 37, 37);
+    font-size: 12px;
+    margin-right: 55px;
+    margin-left: 5px;
+}

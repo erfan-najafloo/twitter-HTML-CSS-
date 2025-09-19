@@ -1,0 +1,381 @@
+aside {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 20px;
+    width: 250px;
+    height: 100vh;
+    left: 0;
+    position: sticky;
+    padding-right: 30px;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    overflow-x: hidden;
+    flex-shrink: 0;
+    background-color: white;
+            z-index: 300;
+
+}
+
+@media (max-width: 1264px) {
+    aside {
+        width: 68px;
+        /* عرض کم شده */
+        padding-right: 0;
+    }
+
+    .post-buttom {
+        display: none !important;
+    }
+
+    .home p,
+    .explore p,
+    .notifications p,
+    .messages p,
+    .grok p,
+    .bookmark p,
+    .jobs p,
+    .communities p,
+    .premium-sidebar p,
+    .verified-orgs p,
+    .profile p,
+    .more p {
+        display: none !important;
+        /* مخفی کردن متن‌ها */
+    }
+
+    @media (max-width: 1264px) {
+
+        /* افزایش ارتفاع آیتم‌ها */
+        .home,
+        .explore,
+        .notifications,
+        .messages,
+        .grok,
+        .communities,
+        .profile,
+        .more,
+        .premium-sidebar,
+        .bookmark,
+        .jobs,
+        .verified-orgs {
+            height: 50px !important;
+            /* ارتفاع افزایش یافته */
+            padding: 15px 12px !important;
+            justify-content: center !important;
+        }
+
+        /* تنظیمات آیکون‌ها */
+        .home img,
+        .explore img,
+        .notifications img,
+        .messages img,
+        .grok img,
+        .communities img,
+        .profile img,
+        .more img,
+        .premium-sidebar img,
+        .bookmark img,
+        .jobs img,
+        .verified-orgs img {
+            height: 28px !important;
+            /* سایز بزرگتر آیکون‌ها */
+            margin-right: 0 !important;
+            margin-bottom: 0 !important;
+        }
+
+        /* تنظیمات کانتینر سایدبار */
+        aside {
+            justify-content: space-between;
+            /* توزیع فضای عمودی */
+            padding-top: 20px;
+            padding-bottom: 20px;
+        }
+
+        /* تنظیمات بخش اکانت */
+        .account {
+            padding: 15px 0 !important;
+        }
+    }
+
+    .post-buttom {
+        width: 50px;
+        padding: 16px 0;
+        margin-left: 9px;
+    }
+
+    .account {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px 0 !important;
+        width: 100% !important;
+    }
+
+    .account-id,
+    .account-tools {
+        display: none !important;
+    }
+
+    .profile-picture img {
+        height: 40px !important;
+        width: 40px !important;
+    }
+
+    .channel-name {
+        display: none;
+    }
+}
+
+@media (max-height: 600px) {
+    aside {
+        top: 0;
+        left: 0;
+        height: 100vh;
+        overflow-y: auto;
+        z-index: 100;
+    }
+
+
+
+    .communities {
+        padding: 0;
+        display: none !important;
+    }
+}
+
+
+@media (max-height: 700px) {
+    .premium-sidebar {
+        display: none !important;
+    }
+}
+
+@media (max-height: 740px) {
+    .verified-orgs {
+        display: none !important;
+    }
+}
+
+@media (max-height: 780px) {
+    .bookmark {
+        display: none !important;
+    }
+}
+
+@media (max-height:820px) {
+    .jobs {
+        display: none !important;
+    }
+}
+
+
+
+
+
+
+.x-logo {
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    cursor: pointer;
+    padding-left: 14px;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.home,
+.explore,
+.notifications,
+.messages,
+.grok,
+.communities,
+.profile,
+.more,
+.premium-sidebar,
+.bookmark,
+.jobs,
+.verified-orgs {
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    cursor: pointer;
+    padding: 12px;
+    transition: 0.15s;
+}
+
+.home:hover,
+.explore:hover,
+.notifications:hover,
+.messages:hover,
+.grok:hover,
+.communities:hover,
+.profile:hover,
+.more:hover,
+.premium-sidebar:hover,
+.bookmark:hover,
+.jobs:hover,
+.verified-orgs:hover {
+    background-color: rgb(235, 235, 235);
+    border-radius: 57px;
+    padding-right: 20px;
+}
+
+@media (min-height:900px) {
+
+    .home,
+    .explore,
+    .notifications,
+    .messages,
+    .grok,
+    .communities,
+    .profile,
+    .more,
+    .premium-sidebar,
+    .bookmark,
+    .jobs,
+    .verified-orgs {
+        height: 30px !important;
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        cursor: pointer;
+        padding: 12px;
+    }
+
+}
+
+@media (min-height:950px) {
+
+    .home,
+    .explore,
+    .notifications,
+    .messages,
+    .grok,
+    .communities,
+    .profile,
+    .more,
+    .premium-sidebar,
+    .bookmark,
+    .jobs,
+    .verified-orgs {
+        height: 35px !important;
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        cursor: pointer;
+        padding: 12px;
+    }
+
+}
+
+
+.home img,
+.explore img,
+.notifications img,
+.messages img,
+.grok img,
+.communities img,
+.profile img,
+.more img,
+.premium-sidebar img,
+.bookmark img,
+.jobs img,
+.verified-orgs img {
+    height: 30px;
+    margin-right: 15px;
+}
+
+.x-logo img {
+    height: 100%;
+}
+
+.notif-bar {
+    /* display: flex; */
+    position: relative;
+}
+
+.notif {
+    display: flex;
+    font-size: 12px;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 151, 197);
+    color: white;
+    border: solid;
+    border-color: white;
+    border-width: 2px;
+    border-radius: 25px;
+    height: 15px;
+    width: 15px;
+    left: 13px;
+    top: 1px;
+}
+
+.post-buttom {
+    border: none;
+    border-radius: 25px;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    padding: 16px 75px;
+    margin-top: 15px;
+    font-size: 15px;
+    margin-bottom: 40px;
+    width: 90%;
+    opacity: 1;
+    transition: 0.3s;
+}
+
+.post:hover {
+    opacity: 0.88;
+}
+
+.account {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 2px 10px;
+    width: 200px;
+
+
+
+}
+
+.account:hover {
+    background-color: rgb(235, 235, 235);
+    border-radius: 57px;
+    padding: 2px 10px;
+    width: 100%;
+}
+
+.account-id {
+    padding: 0 15px;
+
+}
+
+.channel-name {
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 5px;
+    margin-left: 4px;
+}
+
+.channel-id {
+    margin-top: 0;
+    color: gray;
+    margin-left: 4px;
+
+}
+
+.profile-picture img {
+    height: 50px;
+    border-radius: 35px;
+}
+
+.account-tools img {
+    height: 20px;
+    margin-left: 50px;
+}

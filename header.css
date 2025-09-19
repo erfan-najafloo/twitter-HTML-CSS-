@@ -1,0 +1,48 @@
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    background-color: white;
+    opacity: 0.95;
+    top: 0;
+    /* margin-left: 85px; */
+    border-bottom: solid;
+    border-left: solid;
+    border-right: solid;
+    border-width: 1px;
+    color: rgb(236, 236, 236);
+    z-index:150;
+}
+
+.for-you,
+.following {
+    font-family: arial;
+    display: flex;
+    width: 275px;
+    justify-content: center;
+    align-items: center;
+    color: rgb(88, 88, 88);
+    flex-direction: column;
+    cursor: pointer;
+}
+
+
+
+.for-you:hover,
+.following:hover {
+    background-color: rgb(216, 216, 216);
+}
+
+
+
+/* .for-you:active,
+.following:active {
+    color: black;
+    font-weight: 600;
+    border-bottom: solid;
+    border-color: rgb(29, 155, 240);
+    border-radius: 2px;
+    border-width: 2px;
+} */
